@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "465454046182",
+    "project_id": "vanajagratha",
+    "storage_bucket": "vanajagratha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:465454046182:android:f0dadc7e3089c440845427",
+        "android_client_info": {
+          "package_name": "com.test.vanajagratha"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "465454046182-krvslpdf3lmul182rfp1d990m4g2mcok.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA43zNGkx4OdSYGfdNZomPMFhvk6xez7w0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "465454046182-krvslpdf3lmul182rfp1d990m4g2mcok.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
